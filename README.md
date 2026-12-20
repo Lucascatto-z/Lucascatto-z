@@ -1,116 +1,52 @@
-<!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Lucas%20Catto&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack&descSize=22&descAlignY=60" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Lucas%20Zanardi%20Catto&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvimento%20Web%2C%20Back-end%20e%20Mobile&descSize=20&descAlignY=60" alt="Lucas Zanardi Catto" />
 
-<a href="https://github.com/Lucascatto-z">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Ol%C3%A1%2C+eu+sou+o+Lucas+Zanardi+Catto+%F0%9F%91%8B;Desenvolvedor+Full+Stack;Apaixonado+por+criar+experi%C3%AAncias+modernas;Transformando+ideias+em+interfaces+%E2%9C%A8" alt="Typing SVG" />
-</a>
-
-<br/>
-
-![Perfil](https://komarev.com/ghpvc/?username=Lucascatto-z&label=Visitas&color=0e75b6&style=flat-square)
-![Seguidores](https://img.shields.io/github/followers/Lucascatto-z?label=Seguidores&style=flat-square&color=2c5364)
-![Repositórios](https://img.shields.io/badge/Repositórios-17-203a43?style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lucas%20Catto-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-catto-a66886372)
+[![E-mail](https://img.shields.io/badge/E--mail-cattolucas827%40gmail.com-203a43?style=flat-square&logo=gmail&logoColor=white)](mailto:cattolucas827@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
-```js
-const lucas = {
-  nome: "Lucas Zanardi Catto",
-  funcao: "Desenvolvedor Full Stack",
-  localizacao: "São Paulo, Brasil 🇧🇷",
-  foco: ["Front-end e Back-end", "Código limpo", "Boas práticas"],
-  objetivo: "Criar aplicações completas, do banco de dados à interface",
-};
-```
+Sou estudante do 2º ano de **Desenvolvimento de Software Multiplataforma (DSM)** na **Fatec Matão**, com conclusão prevista para 2027, e moro em **Matão, SP**.
 
-- 🔭 Atualmente trabalhando em projetos com **React + Vite + Firebase**
-- 🌱 Aprofundando meus estudos em **arquitetura de software e princípios SOLID**
-- 💬 Pergunte-me sobre **JavaScript, PHP e desenvolvimento web de ponta a ponta**
-- ⚡ Curiosidade: gosto de ver uma ideia sair do papel e virar uma aplicação completa
+Desenvolvo projetos web, APIs REST e aplicativos mobile, buscando aplicar boas práticas, código limpo e arquitetura organizada em cada entrega. Atualmente busco uma oportunidade de **estágio ou vaga júnior** em desenvolvimento de software, web ou suporte de TI.
 
----
-
-## 🛠️ Tecnologias e Ferramentas
+## Tecnologias
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,php,firebase&perline=8" alt="Skills" />
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,postman&perline=6" alt="Ferramentas" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,php,flutter,dart,mysql,mongodb,firebase,git,github&perline=13" alt="Tecnologias" />
 
 </div>
 
----
+- **Front-end:** HTML5, CSS3, JavaScript e React
+- **Back-end:** Node.js, Express, PHP e APIs REST
+- **Mobile:** Flutter e Dart
+- **Banco de dados e serviços:** MySQL/SQL, MongoDB e Firebase
+- **Ferramentas:** Git e GitHub
 
-## 📊 Estatísticas do GitHub
+## Projetos em destaque
 
-<div align="center">
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| [Empresa_Crud](https://github.com/Lucascatto-z/Empresa_Crud) | Cadastro e gerenciamento de empresas e funcionários | PHP · MySQL |
+| [ParkFácil](https://github.com/Lucascatto-z/ParkFacil) | Cálculo de tarifas de estacionamento por veículo e serviços adicionais | HTML5 · CSS3 · PHP |
+| [Vite-Project-Firebase](https://github.com/Lucascatto-z/Vite-Project-Firebase) | Lista de tarefas com autenticação de usuários | React · Vite · Firebase |
+| [tarefa_app](https://github.com/Lucascatto-z/tarefa_app) | Gerenciamento de tarefas com persistência local | Flutter · Dart · SQLite |
+| [flutter-catalogo-produtos](https://github.com/Lucascatto-z/flutter-catalogo-produtos) | Catálogo de produtos com listas dinâmicas e tela de detalhes | Flutter · Dart |
+| [flutter-aula14-geolocalizacao](https://github.com/Lucascatto-z/flutter-aula14-geolocalizacao) | Check-in com GPS, permissões nativas e rastreamento em tempo real | Flutter · Dart · Geolocator |
 
-<img src="./profile/stats.svg" alt="GitHub Stats" />
+## Formação
 
-<br/>
+**Desenvolvimento de Software Multiplataforma** — Fatec Matão  
+Conclusão prevista: 2027
 
-<img src="https://streak-stats.demolab.com/?user=Lucascatto-z&theme=dark&hide_border=false" alt="GitHub Streak" />
+## Contato
 
-</div>
-
----
-
-## 🐍 Meus commits
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lucascatto-z/Lucascatto-z/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lucascatto-z/Lucascatto-z/output/github-contribution-grid-snake.svg" />
-  <img alt="Cobrinha comendo os commits" src="https://raw.githubusercontent.com/Lucascatto-z/Lucascatto-z/output/github-contribution-grid-snake.svg" />
-</picture>
-
-</div>
-
----
-
-## 🏆 Conquistas
-
-<div align="center">
-
-<a href="https://github.com/Lucascatto-z?tab=achievements">
-  <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="80" alt="Pull Shark" />
-</a>
-
-**Pull Shark** 🦈
-
-</div>
-
----
-
-## 🤝 Vamos conversar?
-
-<div align="center">
-
-<!-- ⚠️ Troque os links abaixo pelos seus -->
-<a href="https://www.linkedin.com/in/lucas-catto-a66886372" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:cattolucas827@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://wa.me/5516997958810" target="_blank">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-</a>
-
-<br/><br/>
-
-> *"Código bom é aquele que outra pessoa consegue entender."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer" />
-
-</div>
+- **LinkedIn:** [linkedin.com/in/lucas-catto-a66886372](https://www.linkedin.com/in/lucas-catto-a66886372)
+- **E-mail:** [cattolucas827@gmail.com](mailto:cattolucas827@gmail.com)
+- **Localização:** Matão, SP
